@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish B. Nagrani | Global Operations &amp; Transformation Leader</title>
+    <meta name="description" content="Leadership profile of Manish B. Nagrani — Global Operations & Transformation Leader specializing in Multi-Geography Delivery, US Insurance & BFSI Operations, Consumer Advocacy, and AI Transformation.">
+
+    <!-- Google Fonts: Playfair Display for editorial serif headings & Inter for clean sans-serif body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration for Quiet-Luxury Editorial Palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        ivory: {
+                            DEFAULT: '#FAF8F5',
+                            warm: '#F4F0E8',
+                            card: '#FFFFFF',
+                        },
+                        ink: {
+                            DEFAULT: '#132238',
+                            deep: '#0C1726',
+                            muted: '#3B4A5F',
+                            subtle: '#64748B',
+                        },
+                        gold: {
+                            DEFAULT: '#B08D57',
+                            dark: '#8F6F3D',
+                            light: '#C9AA78',
+                            soft: '#F6F0E4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Minimal Editorial Styles -->
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(14px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .editorial-rule {
+            background: linear-gradient(90deg, #B08D57 0%, rgba(176, 141, 87, 0.2) 65%, rgba(19, 34, 56, 0.04) 100%);
+            height: 1px;
+        }
+        .donut-segment {
+            transition: stroke-width 0.25s ease, opacity 0.25s ease;
+            cursor: pointer;
+        }
+        .donut-segment:hover {
+            stroke-width: 5.2;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased selection:bg-gold/20 selection:text-ink">
+
+    <!-- ===================================================================== -->
+    <!-- 1. STICKY HEADER / NAVIGATION                                         -->
+    <!-- ===================================================================== -->
+    <header id="navbar" class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-ink/10 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3.5">
+                <!-- Brand Mark -->
+                <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+                    <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-ink text-ivory font-serif font-semibold text-base tracking-wider border border-gold/50 shadow-sm group-hover:bg-gold transition-colors">
+                        MN
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-serif font-semibold text-ink text-lg leading-tight tracking-tight">Manish B. Nagrani</span>
+                        <span class="text-[11px] font-medium uppercase tracking-[0.14em] text-gold-dark">Global Operations Leader</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink-muted" aria-label="Primary Navigation">
+                    <a href="#pillars" class="hover:text-gold-dark transition-colors py-1">Leadership Pillars</a>
+                    <a href="#multi-geography" class="hover:text-gold-dark transition-colors py-1">Multi-Geography</a>
+                    <a href="#outcomes" class="hover:text-gold-dark transition-colors py-1">Outcomes</a>
+                    <a href="#timeline" class="hover:text-gold-dark transition-colors py-1">Career Timeline</a>
+                    <a href="#credentials" class="hover:text-gold-dark transition-colors py-1">Credentials</a>
+                    <a href="#contact" class="hover:text-gold-dark transition-colors py-1">Contact</a>
+                </nav>
+
+                <!-- Connect CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-ink text-ivory text-sm font-medium hover:bg-gold transition-colors shadow-sm">
+                        Connect
+                    </a>
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-ink hover:bg-ivory-warm focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-ink/10 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+            <a href="#pillars" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Leadership Pillars</a>
+            <a href="#multi-geography" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Multi-Geography</a>
+            <a href="#outcomes" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Outcomes</a>
+            <a href="#timeline" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Career Timeline</a>
+            <a href="#credentials" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Credentials</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-ivory-warm hover:text-gold-dark">Contact</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-link block w-full text-center px-4 py-2.5 rounded-lg bg-ink text-ivory text-sm font-medium hover:bg-gold transition-colors">Connect</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ===================================================================== -->
+        <!-- 2. HERO SECTION                                                       -->
+        <!-- ===================================================================== -->
+        <section class="relative bg-ink text-ivory overflow-hidden">
+            <!-- Subtle Architectural Glow -->
+            <div class="absolute inset-0 pointer-events-none opacity-20">
+                <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold blur-3xl"></div>
+                <div class="absolute bottom-0 left-1/4 w-80 h-80 rounded-full bg-gold/40 blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-24 lg:pb-24">
+                <div class="max-w-4xl">
+                    <!-- Eyebrow -->
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-gold/30 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-gold-light"></span>
+                        <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-light">
+                            Global Operations &amp; Transformation Leader
+                        </span>
+                    </div>
+
+                    <!-- Headline -->
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-ivory leading-[1.15] mb-6">
+                        Scaling Global Operations Through Discipline, AI Transformation &amp; Consumer Advocacy.
+                    </h1>
+
+                    <!-- Subheadline -->
+                    <p class="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed max-w-3xl mb-10 font-light">
+                        20+ years leading large-scale US Insurance, BFSI, Logistics, and BPO/GCC operations across North America, Europe, and India&mdash;combining Lean Six Sigma rigor, Generative AI enablement, and Consumer Advocacy to deliver measurable enterprise value.
+                    </p>
+
+                    <!-- Hero CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#outcomes" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-gold hover:bg-gold-dark text-ink-deep font-semibold text-sm sm:text-base transition-colors shadow-lg shadow-black/20">
+                            <span>Explore Impact</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-white/5 hover:bg-white/10 text-ivory border border-white/20 font-medium text-sm sm:text-base transition-colors">
+                            <span>Connect Directly</span>
+                            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4 Key Impact Metric Cards -->
+                <div class="mt-14 pt-10 border-t border-white/10">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <!-- Metric 1 -->
+                        <div class="rounded-xl bg-white/[0.04] border border-white/10 p-6 hover:border-gold/40 transition-colors">
+                            <div class="font-serif text-3xl sm:text-4xl font-semibold text-ivory tracking-tight">$5.6B</div>
+                            <div class="mt-2 text-xs sm:text-sm text-slate-300 leading-snug">Annual US Group Benefits Premium Posting Accountability</div>
+                        </div>
+                        <!-- Metric 2 -->
+                        <div class="rounded-xl bg-white/[0.04] border border-white/10 p-6 hover:border-gold/40 transition-colors">
+                            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light tracking-tight">$16M &rarr; $6M</div>
+                            <div class="mt-2 text-xs sm:text-sm text-slate-300 leading-snug">Due &amp; Unpaid Reduction Through Operational Governance</div>
+                        </div>
+                        <!-- Metric 3 -->
+                        <div class="rounded-xl bg-white/[0.04] border border-white/10 p-6 hover:border-gold/40 transition-colors">
+                            <div class="font-serif text-3xl sm:text-4xl font-semibold text-ivory tracking-tight">38 &rarr; 145</div>
+                            <div class="mt-2 text-xs sm:text-sm text-slate-300 leading-snug">Operational Headcount Scaled Across Multi-Site Delivery</div>
+                        </div>
+                        <!-- Metric 4 -->
+                        <div class="rounded-xl bg-white/[0.04] border border-white/10 p-6 hover:border-gold/40 transition-colors">
+                            <div class="font-serif text-3xl sm:text-4xl font-semibold text-gold-light tracking-tight">$1.6M</div>
+                            <div class="mt-2 text-xs sm:text-sm text-slate-300 leading-snug">Operating Expense Impact via Real-Time Automation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. CORE LEADERSHIP PILLARS                                            -->
+        <!-- ===================================================================== -->
+        <section id="pillars" class="py-20 lg:py-24 bg-ivory">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-14 reveal">
+                    <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-dark">Leadership Architecture</span>
+                    <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-ink tracking-tight">
+                        Core Leadership Pillars
+                    </h2>
+                    <div class="editorial-rule w-28 mt-4 mb-4"></div>
+                    <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
+                        Six integrated capabilities honed across global enterprise operations, combining cross-border delivery scale, domain mastery, and modern AI transformation.
+                    </p>
+                </div>
+
+                <!-- 6-Card Refined Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Pillar 1 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-ink text-gold-light flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">Multi-Geography Delivery Leadership</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            End-to-end delivery across the US, East Central Europe, Asia, and India (Chennai &amp; Gurgaon), including full cross-border process migrations and virtual team scale.
+                        </p>
+                    </article>
+
+                    <!-- Pillar 2 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-ink text-gold-light flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">US Insurance &amp; Financial Services Operations</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            Deep operational ownership across US Group Benefits&mdash;Underwriting, Member Enrollment, Rating, Quoting, Billing &amp; Payments, Core Posting, and Large Market operations.
+                        </p>
+                    </article>
+
+                    <!-- Pillar 3 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-gold text-ink-deep flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">Consumer Advocacy</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            Certified Consumer Advocacy Leader driving Voice of Customer (VoC) service redesign, turnaround time optimization, proactive care, and seamless end-to-end client experiences.
+                        </p>
+                    </article>
+
+                    <!-- Pillar 4 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-ink text-gold-light flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">AI &amp; Business Transformation</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            Enterprise AI &amp; automation leadership spanning Generative AI, Microsoft Copilot, Power Automate, UiPath RPA, and the &ldquo;Prompt to Process&rdquo; enterprise showcase.
+                        </p>
+                    </article>
+
+                    <!-- Pillar 5 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-ink text-gold-light flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">Operational Excellence &amp; Governance</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            Lean Six Sigma Black Belt and SAFe Agile discipline applied to risk analysis, business continuity, quality governance, and rigorous financial performance.
+                        </p>
+                    </article>
+
+                    <!-- Pillar 6 -->
+                    <article class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7 hover:border-gold/60 hover:shadow-md transition-all">
+                        <div class="w-11 h-11 rounded-lg bg-gold text-ink-deep flex items-center justify-center mb-5">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-ink mb-3">People Leadership &amp; Talent Development</h3>
+                        <p class="text-sm text-ink-muted leading-relaxed">
+                            Scaling high-accountability teams, leadership coaching, JEDI inclusion, and capability building&mdash;including cross-training 61+ specialists across multi-site hubs.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 4. INTERACTIVE MULTI-GEOGRAPHY FOOTPRINT                              -->
+        <!-- ===================================================================== -->
+        <section id="multi-geography" class="py-20 lg:py-24 bg-ivory-warm border-y border-ink/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-10 reveal">
+                    <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-dark">Global Operating Model</span>
+                    <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-ink tracking-tight">
+                        Multi-Geography Footprint
+                    </h2>
+                    <div class="editorial-rule w-28 mt-4 mb-4"></div>
+                    <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
+                        Demonstrated track record governing distributed teams, migrating complex operations across borders, and sustaining zero-disruption delivery across time zones.
+                    </p>
+                </div>
+
+                <!-- Interactive Region Tabs -->
+                <div class="reveal">
+                    <div class="inline-flex flex-wrap gap-2 p-1.5 rounded-xl bg-ivory-card border border-ink/10 shadow-sm mb-8" role="tablist" aria-label="Delivery Regions">
+                        <button type="button" role="tab" aria-selected="true" data-region="us" class="region-tab px-5 py-2.5 rounded-lg text-sm font-medium transition-all bg-ink text-ivory shadow-sm">
+                            United States
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-region="europe" class="region-tab px-5 py-2.5 rounded-lg text-sm font-medium transition-all text-ink-muted hover:text-ink hover:bg-ivory-warm">
+                            East Central Europe
+                        </button>
+                        <button type="button" role="tab" aria-selected="false" data-region="india" class="region-tab px-5 py-2.5 rounded-lg text-sm font-medium transition-all text-ink-muted hover:text-ink hover:bg-ivory-warm">
+                            India &amp; Asia
+                        </button>
+                    </div>
+
+                    <!-- Region Panel Container -->
+                    <div class="rounded-2xl bg-ivory-card border border-ink/10 shadow-sm p-6 sm:p-8 lg:p-10">
+
+                        <!-- TAB 1: UNITED STATES -->
+                        <div id="panel-us" class="region-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-5">
+                                <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark bg-gold-soft px-3 py-1 rounded-full">
+                                    US Group Benefits Insurance &amp; Financial Services
+                                </div>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">
+                                    Enterprise US Insurance Operations &amp; Client Governance
+                                </h3>
+                                <p class="text-ink-muted leading-relaxed">
+                                    Accountable for $5.6B in annual US Group Benefits premium posting while leading end-to-end delivery across Billing &amp; Payments, Member Enrollment, Underwriting, Rating, and Quoting. Partnered directly with US senior leaders, brokers, sales, and underwriting teams.
+                                </p>
+                                <ul class="space-y-3 text-sm text-ink pt-1">
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Transition &amp; Ownership Scale:</strong> Transitioned 94% of Small Group business (virtually training 46 raters on disability products) and grew Intake Review ownership from <strong>40% to 100%</strong>.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Commercial &amp; Proposal Impact:</strong> Managed Rating &amp; Quoting across brokers, sales, and underwriting including formal RFP activity, lifting close ratio by <strong>5%</strong>.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Financial Services Risk Modeling:</strong> Delivered risk modeling engagements for marquee global clients including <strong>Goldman Sachs, BCG, and Morgan Stanley</strong>.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-xl bg-ink text-ivory p-6 sm:p-7 space-y-5">
+                                    <div class="text-xs uppercase tracking-[0.16em] text-gold-light font-semibold">US Operations Snapshot</div>
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10">
+                                            <div class="font-serif text-2xl font-semibold text-gold-light">$5.6B</div>
+                                            <div class="text-xs text-slate-300 mt-1">Premium Posting</div>
+                                        </div>
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10">
+                                            <div class="font-serif text-2xl font-semibold text-ivory">94%</div>
+                                            <div class="text-xs text-slate-300 mt-1">Small Group Transitioned</div>
+                                        </div>
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10 col-span-2">
+                                            <div class="font-serif text-xl font-semibold text-ivory">40% &rarr; 100% Intake Review</div>
+                                            <div class="text-xs text-slate-300 mt-1">Full ownership expansion across US Group Benefits</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TAB 2: EAST CENTRAL EUROPE -->
+                        <div id="panel-europe" class="region-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-5">
+                                <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark bg-gold-soft px-3 py-1 rounded-full">
+                                    Maersk GSC &bull; 4-Country Export Operations
+                                </div>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">
+                                    Cross-Border Migration &amp; Voice of Customer Leadership
+                                </h3>
+                                <p class="text-ink-muted leading-relaxed">
+                                    Owned multi-geography export operations for East Central Europe across four countries and migrated the entire exports process from Europe to Chennai. Conducted onsite Voice of Customer visits across Hungary, Poland, Czech Republic, and Slovakia (2013 &amp; 2015) to shape service redesign.
+                                </p>
+                                <ul class="space-y-3 text-sm text-ink pt-1">
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Booking Confirmation SLA:</strong> Improved 2-hour manual booking confirmations from <strong>75% to 98%</strong> by identifying and eliminating process stops.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Booking Automation:</strong> Cut average confirmation time from <strong>1h 15m down to ~5 minutes</strong> while supporting global workflow management and proactive care.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Interactive SVG Donut Chart for ECE Volume Split -->
+                            <div class="lg:col-span-5">
+                                <div class="rounded-xl bg-ivory border border-ink/10 p-6">
+                                    <div class="flex items-center justify-between mb-5">
+                                        <span class="text-xs font-semibold uppercase tracking-[0.14em] text-ink">ECE Volume Split</span>
+                                        <span class="text-xs font-medium text-ink-subtle">Hover segment</span>
+                                    </div>
+
+                                    <div class="flex flex-col sm:flex-row items-center gap-6">
+                                        <div class="relative w-36 h-36 shrink-0">
+                                            <svg viewBox="0 0 36 36" class="w-full h-full -rotate-90" aria-label="East Central Europe Volume Split Donut Chart">
+                                                <!-- Poland: 45% -->
+                                                <circle class="donut-segment" data-country="Poland" data-pct="45%" cx="18" cy="18" r="15.915" fill="transparent" stroke="#132238" stroke-width="4.2" stroke-dasharray="45 55" stroke-dashoffset="0"></circle>
+                                                <!-- Hungary: 35% -->
+                                                <circle class="donut-segment" data-country="Hungary" data-pct="35%" cx="18" cy="18" r="15.915" fill="transparent" stroke="#B08D57" stroke-width="4.2" stroke-dasharray="35 65" stroke-dashoffset="-45"></circle>
+                                                <!-- Czech Republic: 15% -->
+                                                <circle class="donut-segment" data-country="Czech Rep." data-pct="15%" cx="18" cy="18" r="15.915" fill="transparent" stroke="#475569" stroke-width="4.2" stroke-dasharray="15 85" stroke-dashoffset="-80"></circle>
+                                                <!-- Slovakia: 5% -->
+                                                <circle class="donut-segment" data-country="Slovakia" data-pct="5%" cx="18" cy="18" r="15.915" fill="transparent" stroke="#CBD5E1" stroke-width="4.2" stroke-dasharray="5 95" stroke-dashoffset="-95"></circle>
+                                            </svg>
+                                            <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
+                                                <span id="donut-center-pct" class="font-serif text-lg font-bold text-ink">100%</span>
+                                                <span id="donut-center-label" class="text-[10px] uppercase tracking-wider text-ink-subtle">4 Markets</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="w-full space-y-3 text-sm">
+                                            <div>
+                                                <div class="flex justify-between text-xs font-medium mb-1">
+                                                    <span class="text-ink flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-ink"></span>Poland</span>
+                                                    <span class="font-semibold text-ink">45%</span>
+                                                </div>
+                                                <div class="w-full bg-ink/10 rounded-full h-1.5"><div class="bg-ink h-1.5 rounded-full" style="width: 45%"></div></div>
+                                            </div>
+                                            <div>
+                                                <div class="flex justify-between text-xs font-medium mb-1">
+                                                    <span class="text-ink flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-gold"></span>Hungary</span>
+                                                    <span class="font-semibold text-ink">35%</span>
+                                                </div>
+                                                <div class="w-full bg-ink/10 rounded-full h-1.5"><div class="bg-gold h-1.5 rounded-full" style="width: 35%"></div></div>
+                                            </div>
+                                            <div>
+                                                <div class="flex justify-between text-xs font-medium mb-1">
+                                                    <span class="text-ink flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span>Czech Republic</span>
+                                                    <span class="font-semibold text-ink">15%</span>
+                                                </div>
+                                                <div class="w-full bg-ink/10 rounded-full h-1.5"><div class="bg-slate-600 h-1.5 rounded-full" style="width: 15%"></div></div>
+                                            </div>
+                                            <div>
+                                                <div class="flex justify-between text-xs font-medium mb-1">
+                                                    <span class="text-ink flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>Slovakia</span>
+                                                    <span class="font-semibold text-ink">5%</span>
+                                                </div>
+                                                <div class="w-full bg-ink/10 rounded-full h-1.5"><div class="bg-slate-300 h-1.5 rounded-full" style="width: 5%"></div></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TAB 3: INDIA & ASIA -->
+                        <div id="panel-india" class="region-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div class="lg:col-span-7 space-y-5">
+                                <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark bg-gold-soft px-3 py-1 rounded-full">
+                                    Chennai &amp; Gurgaon Delivery Hubs &bull; Asia Coverage
+                                </div>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">
+                                    Multi-Site Hub Scale &amp; Resilient Business Continuity
+                                </h3>
+                                <p class="text-ink-muted leading-relaxed">
+                                    Built and led multi-site delivery hubs across Chennai and Gurgaon, scaling operational headcount from 38 to 145 while managing a 65-member virtual team and establishing specialized Europe &amp; Asia client delivery units.
+                                </p>
+                                <ul class="space-y-3 text-sm text-ink pt-1">
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Multi-Site Capability Building:</strong> Cross-trained <strong>61 raters</strong> across Chennai and Gurgaon, stabilizing Registration and Rating as steady-state work.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Zero-SLA-Impact Continuity (2020):</strong> Shifted <strong>65% of staff to remote work in Week 1</strong> with zero service-level disruption.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Regional Multi-Product Delivery:</strong> Established specialized Europe &amp; Asia client teams at RR Donnelley, leading a <strong>94-member, 4-product unit</strong>.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="mt-1.5 w-2 h-2 rounded-full bg-gold shrink-0"></span>
+                                        <span><strong>Multi-Site Shift Escalation Ownership:</strong> Acted as a single escalation point of contact for a given shift at RR Donnelley for <strong>Sri Lanka, Manila, and Chennai</strong>.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-5">
+                                <div class="rounded-xl bg-ink text-ivory p-6 sm:p-7 space-y-5">
+                                    <div class="text-xs uppercase tracking-[0.16em] text-gold-light font-semibold">India &amp; Asia Scale</div>
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10">
+                                            <div class="font-serif text-2xl font-semibold text-gold-light">38 &rarr; 145</div>
+                                            <div class="text-xs text-slate-300 mt-1">Headcount Scaled</div>
+                                        </div>
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10">
+                                            <div class="font-serif text-2xl font-semibold text-ivory">61</div>
+                                            <div class="text-xs text-slate-300 mt-1">Raters Cross-Trained</div>
+                                        </div>
+                                        <div class="p-4 rounded-lg bg-white/5 border border-white/10 col-span-2">
+                                            <div class="font-serif text-xl font-semibold text-ivory">65% Remote in Week 1</div>
+                                            <div class="text-xs text-slate-300 mt-1">2020 Business Continuity with zero SLA impact</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 5. FILTERABLE BUSINESS OUTCOMES & CASE HIGHLIGHTS                     -->
+        <!-- ===================================================================== -->
+        <section id="outcomes" class="py-20 lg:py-24 bg-ivory">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-dark">Measured Value Creation</span>
+                        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-ink tracking-tight">
+                            Business Outcomes &amp; Case Highlights
+                        </h2>
+                        <div class="editorial-rule w-28 mt-4"></div>
+                    </div>
+
+                    <!-- Interactive Filter Pills -->
+                    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Business Outcomes">
+                        <button type="button" data-filter="all" class="impact-filter px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ink text-ivory transition-colors">
+                            All Outcomes
+                        </button>
+                        <button type="button" data-filter="advocacy" class="impact-filter px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ivory-warm text-ink-muted hover:bg-gold-soft hover:text-ink transition-colors">
+                            Consumer Advocacy
+                        </button>
+                        <button type="button" data-filter="ai" class="impact-filter px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ivory-warm text-ink-muted hover:bg-gold-soft hover:text-ink transition-colors">
+                            AI &amp; Automation
+                        </button>
+                        <button type="button" data-filter="scale" class="impact-filter px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ivory-warm text-ink-muted hover:bg-gold-soft hover:text-ink transition-colors">
+                            Scale &amp; Governance
+                        </button>
+                        <button type="button" data-filter="excellence" class="impact-filter px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-ivory-warm text-ink-muted hover:bg-gold-soft hover:text-ink transition-colors">
+                            Operational Excellence
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 9 Case Highlight Cards -->
+                <div id="impact-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+
+                    <!-- Card 1 -->
+                    <article data-category="scale" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-gold-soft text-gold-dark">Scale &amp; Governance</span>
+                                <span class="text-xs font-medium text-ink-subtle">2024 &ndash; 2026</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">$16M &rarr; $6M</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Due &amp; Unpaid Reduction</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Reduced Due &amp; Unpaid from $16M to $6M (2024&ndash;2026) through tighter financial discipline and operational governance across $5.6B in annual premium posting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article data-category="ai" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-ink/5 text-ink">AI &amp; Automation</span>
+                                <span class="text-xs font-medium text-ink-subtle">Zero-Touch</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">$1.6M OpEx Impact</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Real-Time Transaction Automation</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Delivered ~$1.6M in Operating Expense impact by mentoring a flagship real-time, zero-touch transaction automation initiative with no manual intervention.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article data-category="ai" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-ink/5 text-ink">AI &amp; Automation</span>
+                                <span class="text-xs font-medium text-ink-subtle">Aug 2026</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">Prompt to Process</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Enterprise Generative AI Showcase</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Planned and led an enterprise-wide Generative AI showcase deploying Microsoft Copilot &amp; Power Automate; served as global AI Change Champion mentoring on Copilot &amp; Claude.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article data-category="advocacy" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-gold-soft text-gold-dark">Consumer Advocacy</span>
+                                <span class="text-xs font-medium text-ink-subtle">Jun 2022</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">7% TAT &bull; 7 FTE</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Guardian Innovator Award</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Simplified cross-business-unit workflows and aligned teams on end-to-end customer experience, improving turnaround time by 7% and efficiency by 7 FTE.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article data-category="advocacy" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-gold-soft text-gold-dark">Consumer Advocacy</span>
+                                <span class="text-xs font-medium text-ink-subtle">East Central Europe</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">1h 15m &rarr; ~5 Min</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Booking Confirmation Speed</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Cut average booking confirmation from 1h 15m to ~5 minutes and lifted 2-hour SLA performance from 75% to 98% across East Central Europe.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article data-category="excellence" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-ivory-warm text-ink-muted">Operational Excellence</span>
+                                <span class="text-xs font-medium text-ink-subtle">US Insurance</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">+5% Close Ratio</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Rating, Quoting &amp; RFP Delivery</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Improved proposal close ratio by 5% across Rating, Quoting, and formal RFP delivery in close partnership with brokers, sales, and underwriting.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 7 -->
+                    <article data-category="advocacy" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-gold-soft text-gold-dark">Consumer Advocacy</span>
+                                <span class="text-xs font-medium text-ink-subtle">Mar 2023</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">Pinnacle Award</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">&ldquo;The Spotlight&rdquo; Frontline Program</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Honored with the Pinnacle Award; organized and coached frontline talent to present purpose-aligned customer stories directly to Guardian&rsquo;s CEO.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 8 -->
+                    <article data-category="scale" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-gold-soft text-gold-dark">Scale &amp; Governance</span>
+                                <span class="text-xs font-medium text-ink-subtle">2020 Continuity</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">Zero SLA Impact</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Rapid Remote Continuity</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Led rapid business continuity execution, transitioning 65% of the operational workforce to remote delivery in Week 1 with zero service-level disruption.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 9 -->
+                    <article data-category="excellence" class="impact-card reveal rounded-xl bg-ivory-card border border-ink/10 p-7 flex flex-col justify-between hover:border-gold/60 hover:shadow-md transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-ivory-warm text-ink-muted">Operational Excellence</span>
+                                <span class="text-xs font-medium text-ink-subtle">RR Donnelley</span>
+                            </div>
+                            <div class="font-serif text-2xl font-semibold text-ink mb-2">-8% Revise Rate</div>
+                            <h3 class="text-base font-semibold text-ink mb-2">Lean Six Sigma Throughput</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Delivered a Lean Six Sigma project cutting internal revise rate by 8% and boosting throughput by 3% across a 94-member, 4-product delivery team.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 6. CAREER TIMELINE                                                    -->
+        <!-- ===================================================================== -->
+        <section id="timeline" class="py-20 lg:py-24 bg-ivory-warm border-y border-ink/10">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-14 reveal">
+                    <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-dark">Leadership Progression</span>
+                    <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-ink tracking-tight">
+                        Career Timeline
+                    </h2>
+                    <div class="editorial-rule w-28 mt-4 mb-4"></div>
+                    <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
+                        Progressive senior leadership across global technology services, US insurance, maritime logistics, and financial services.
+                    </p>
+                </div>
+
+                <!-- Vertical Editorial Timeline -->
+                <div class="relative border-l-2 border-ink/15 ml-3 sm:ml-4 space-y-7">
+
+                    <!-- 1. HCL Tech -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-gold ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">Deputy General Manager</h3>
+                                <span class="inline-flex items-center text-xs font-semibold px-3 py-1 rounded-full bg-gold-soft text-gold-dark w-fit">Nov 2026 &ndash; Present</span>
+                            </div>
+                            <div class="text-sm font-medium text-ink-subtle">HCL Tech</div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Guardian SDM -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-ink ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">Senior Delivery Manager</h3>
+                                <span class="text-xs font-semibold text-ink-subtle">Apr 2024 &ndash; Oct 2026</span>
+                            </div>
+                            <div class="text-sm font-medium text-gold-dark mb-4">Guardian India Operations Pvt. Ltd.</div>
+                            <ul class="space-y-2 text-sm text-ink-muted leading-relaxed">
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Led Billing &amp; Payments for US Group Benefits with accountability for <strong>$5.6B in annual premium posting</strong>.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Drove down <strong>Due &amp; Unpaid from $16M to $6M</strong> through stronger operational governance and financial discipline.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Led the <strong>&ldquo;Prompt to Process&rdquo;</strong> AI showcase, served as global <strong>AI Change Champion</strong>, and contributed as a Core Team member of the <strong>Wellness WeCare ERG</strong>.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 3. Guardian DM -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-ink ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">Delivery Manager</h3>
+                                <span class="text-xs font-semibold text-ink-subtle">Feb 2016 &ndash; Mar 2024</span>
+                            </div>
+                            <div class="text-sm font-medium text-gold-dark mb-4">Guardian India Operations Pvt. Ltd.</div>
+                            <ul class="space-y-2 text-sm text-ink-muted leading-relaxed">
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Scaled operating headcount from <strong>38 to 145</strong>, managed a <strong>65-member virtual team</strong>, and transitioned <strong>94% of Small Group</strong> business.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Mentored real-time automation delivering <strong>$1.6M OpEx impact</strong>; received the <strong>Pinnacle Award (2023)</strong> and <strong>Guardian Innovator Award (2022)</strong>.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Led enterprise culture initiatives including <strong>Smart Social</strong> (2,801 cumulative participants) and <strong>Guardian&rsquo;s Got Talent</strong> (1,750+ live viewers).</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 4. Maersk GSC -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-ink/50 ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">One Team Customer Service Export Manager (East Central Europe)</h3>
+                                <span class="text-xs font-semibold text-ink-subtle">Aug 2012 &ndash; Sep 2015</span>
+                            </div>
+                            <div class="text-sm font-medium text-gold-dark mb-4">Maersk Global Service Centre</div>
+                            <ul class="space-y-2 text-sm text-ink-muted leading-relaxed">
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Executed full Europe-to-Chennai export process migration across Poland, Hungary, Czech Republic, and Slovakia.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Conducted onsite Voice of Customer visits across all 4 European markets (2013, 2015) and deployed booking automation cutting confirmation time from 1h 15m to ~5 minutes.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 5. RR Donnelley BPI -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-ink/50 ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">Manager, Business Performance Improvement</h3>
+                                <span class="text-xs font-semibold text-ink-subtle">Sep 2010 &ndash; Jul 2012</span>
+                            </div>
+                            <div class="text-sm font-medium text-gold-dark mb-4">RR Donnelley</div>
+                            <ul class="space-y-2 text-sm text-ink-muted leading-relaxed">
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Applied Lean Six Sigma across 3 lines of business, delivering <strong>11 projects &amp; staffing models</strong> and <strong>3 simulations</strong>.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Delivered risk modeling engagements for marquee global clients including <strong>Goldman Sachs, BCG, and Morgan Stanley</strong>.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 6. RR Donnelley AOAM -->
+                    <div class="reveal relative pl-8 sm:pl-10">
+                        <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-ink/35 ring-4 ring-ivory-warm"></span>
+                        <div class="rounded-xl bg-ivory-card border border-ink/10 p-6 shadow-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-1.5">
+                                <h3 class="font-serif text-xl font-semibold text-ink">Associate Operations Account Manager &amp; Client Manager</h3>
+                                <span class="text-xs font-semibold text-ink-subtle">Jan 2005 &ndash; Sep 2010</span>
+                            </div>
+                            <div class="text-sm font-medium text-gold-dark mb-4">RR Donnelley (formerly Office Tiger)</div>
+                            <ul class="space-y-2 text-sm text-ink-muted leading-relaxed">
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Managed a <strong>94-member, 4-product team</strong> across quality, capacity planning, productivity, and Europe &amp; Asia client delivery.</span></li>
+                                <li class="flex items-start gap-2.5"><span class="text-gold mt-1">&bull;</span><span>Earlier roles included Customer Service at <strong>Sutherland Technologies</strong> and Personal Banker at <strong>Citibank N.A.</strong>, Chennai.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 7. CATEGORIZED CREDENTIALS & EDUCATION                                -->
+        <!-- ===================================================================== -->
+        <section id="credentials" class="py-20 lg:py-24 bg-ivory">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-14 reveal">
+                    <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-dark">Continuous Mastery</span>
+                    <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-ink tracking-tight">
+                        Credentials &amp; Education
+                    </h2>
+                    <div class="editorial-rule w-28 mt-4 mb-4"></div>
+                    <p class="text-ink-muted text-base sm:text-lg leading-relaxed">
+                        Recognized certifications across Generative AI, Automation, Consumer Advocacy, US Insurance, Lean Six Sigma Black Belt, and management education.
+                    </p>
+                </div>
+
+                <!-- 4 Grouped Domain Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+
+                    <!-- Group 1: AI & Automation -->
+                    <div class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                            <h3 class="font-serif text-xl font-semibold text-ink">AI &amp; Automation</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm">
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Certified AI Orchestrator</div>
+                                    <div class="text-xs text-ink-subtle">Outskill</div>
+                                </div>
+                                <span class="text-xs font-medium text-gold-dark shrink-0">Nov 2026</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">AI / Copilot Change Champion</div>
+                                    <div class="text-xs text-ink-subtle">Guardian Life</div>
+                                </div>
+                                <span class="text-xs font-medium text-gold-dark shrink-0">Jun 2026</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Certified Generative AI Mastermind</div>
+                                    <div class="text-xs text-ink-subtle">Outskill</div>
+                                </div>
+                                <span class="text-xs font-medium text-gold-dark shrink-0">Dec 2025</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4">
+                                <div>
+                                    <div class="font-semibold text-ink">RPA Certified (UiPath)</div>
+                                    <div class="text-xs text-ink-subtle">UiPath</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">Nov 2020</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Group 2: Consumer Advocacy & Insurance -->
+                    <div class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-ink"></span>
+                            <h3 class="font-serif text-xl font-semibold text-ink">Consumer Advocacy &amp; Insurance</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm">
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Certified Consumer Advocacy Leader</div>
+                                    <div class="text-xs text-ink-subtle">Guardian Life</div>
+                                </div>
+                                <span class="text-xs font-medium text-gold-dark shrink-0">Sep 2025</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4">
+                                <div>
+                                    <div class="font-semibold text-ink">Fellow Life Management Institute &ndash; Level 1</div>
+                                    <div class="text-xs text-ink-subtle">LOMA</div>
+                                </div>
+                                <span class="text-xs font-medium text-gold-dark shrink-0">Apr 2024</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Group 3: Process Excellence & Leadership -->
+                    <div class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                            <h3 class="font-serif text-xl font-semibold text-ink">Process Excellence &amp; Leadership</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm">
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Lean Six Sigma Black Belt</div>
+                                    <div class="text-xs text-ink-subtle">Maersk GSC</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">2014</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">SAFe 4 Certified Practitioner</div>
+                                    <div class="text-xs text-ink-subtle">Scaled Agile</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">Mar 2018</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Certified Master in JEDI</div>
+                                    <div class="text-xs text-ink-subtle">Guardian Life (Justice, Equity, Diversity &amp; Inclusion)</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">2023</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4">
+                                <div>
+                                    <div class="font-semibold text-ink">7 Habits of Highly Effective People</div>
+                                    <div class="text-xs text-ink-subtle">FranklinCovey</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">Aug 2022</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Group 4: Education -->
+                    <div class="reveal rounded-xl bg-ivory-card border border-ink/10 p-7">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-ink"></span>
+                            <h3 class="font-serif text-xl font-semibold text-ink">Education</h3>
+                        </div>
+                        <ul class="space-y-3.5 text-sm">
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">General Management Programme</div>
+                                    <div class="text-xs text-ink-subtle">Loyola Institute of Business Administration</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">2010</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4 pb-3 border-b border-ink/10">
+                                <div>
+                                    <div class="font-semibold text-ink">Bachelor of Commerce (B.Com)</div>
+                                    <div class="text-xs text-ink-subtle">University of Madras / D.G. Vaishnav College</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">2002</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-4">
+                                <div>
+                                    <div class="font-semibold text-ink">GNIIT</div>
+                                    <div class="text-xs text-ink-subtle">NIIT</div>
+                                </div>
+                                <span class="text-xs font-medium text-ink-subtle shrink-0">2002</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- 8. CONTACT FOOTER                                                     -->
+    <!-- ===================================================================== -->
+    <footer id="contact" class="bg-ink text-ivory border-t border-gold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="inline-flex items-center gap-3">
+                        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-white/10 text-ivory font-serif font-semibold text-sm border border-gold/50">MN</span>
+                        <span class="text-xs font-semibold tracking-[0.18em] uppercase text-gold-light">Leadership Contact</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ivory tracking-tight">
+                        Let&rsquo;s Discuss Global Operations &amp; Transformation Leadership
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl font-light">
+                        Open to Senior Director, Vice President, and Global Delivery leadership engagements across US Insurance, BFSI, and enterprise BPO/GCC organizations.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-6 sm:p-8 space-y-5">
+                        <!-- Location -->
+                        <div class="flex items-center gap-3.5 text-sm text-slate-300">
+                            <svg class="w-5 h-5 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span>Chennai, India &bull; Multi-Geography Delivery Leadership</span>
+                        </div>
+
+                        <!-- Email with One-Click Copy -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10">
+                            <div class="flex items-center gap-3 text-sm">
+                                <svg class="w-5 h-5 text-gold-light shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                                <a href="mailto:manishbn@gmail.com" class="text-ivory font-medium hover:text-gold-light transition-colors">manishbn@gmail.com</a>
+                            </div>
+                            <button id="copy-email-btn" type="button" class="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-lg bg-gold hover:bg-gold-dark text-ink-deep text-xs font-semibold transition-colors cursor-pointer">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                </svg>
+                                <span id="copy-email-label">Copy Email</span>
+                            </button>
+                        </div>
+
+                        <!-- Phone & LinkedIn -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                            <a href="tel:+919840296061" class="flex-1 inline-flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-sm font-medium text-slate-200 transition-colors">
+                                <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                                <span>+91-9840296061</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/nagranimanish" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-ivory text-ink hover:bg-gold-soft text-sm font-semibold transition-colors">
+                                <svg class="w-4 h-4 text-ink" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subtle Copyright Bar -->
+            <div class="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+                <div>&copy; <span id="current-year">2026</span> Manish B. Nagrani. Leadership Profile.</div>
+                <div>Consumer Advocacy &bull; Operational Excellence &bull; AI &amp; Transformation</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Subtle Toast Notification for Copy Confirmation -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-ink-deep text-ivory text-sm font-medium shadow-xl border border-gold/50">
+        <span class="w-2 h-2 rounded-full bg-gold-light"></span>
+        <span>Email copied to clipboard</span>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT                                                -->
+    <!-- ===================================================================== -->
+    <script>
+        (function () {
+            // 1. Mobile Navigation Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                iconOpen.classList.toggle('hidden', !isHidden);
+                iconClose.classList.toggle('hidden', isHidden);
+                mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+            }
+
+            if (mobileBtn) {
+                mobileBtn.addEventListener('click', toggleMobileMenu);
+            }
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+
+            // 2. Multi-Geography Interactive Region Tabs
+            const regionTabs = document.querySelectorAll('.region-tab');
+            const regionPanels = document.querySelectorAll('.region-panel');
+
+            regionTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const targetRegion = tab.getAttribute('data-region');
+
+                    regionTabs.forEach(t => {
+                        const isActive = t === tab;
+                        t.setAttribute('aria-selected', String(isActive));
+                        if (isActive) {
+                            t.classList.add('bg-ink', 'text-ivory', 'shadow-sm');
+                            t.classList.remove('text-ink-muted', 'hover:text-ink', 'hover:bg-ivory-warm');
+                        } else {
+                            t.classList.remove('bg-ink', 'text-ivory', 'shadow-sm');
+                            t.classList.add('text-ink-muted', 'hover:text-ink', 'hover:bg-ivory-warm');
+                        }
+                    });
+
+                    regionPanels.forEach(panel => {
+                        if (panel.id === 'panel-' + targetRegion) {
+                            panel.classList.remove('hidden');
+                        } else {
+                            panel.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 3. Interactive SVG Donut Hover Feedback (East Central Europe)
+            const donutSegments = document.querySelectorAll('.donut-segment');
+            const centerPct = document.getElementById('donut-center-pct');
+            const centerLabel = document.getElementById('donut-center-label');
+
+            donutSegments.forEach(seg => {
+                seg.addEventListener('mouseenter', () => {
+                    if (centerPct && centerLabel) {
+                        centerPct.textContent = seg.getAttribute('data-pct');
+                        centerLabel.textContent = seg.getAttribute('data-country');
+                    }
+                });
+                seg.addEventListener('mouseleave', () => {
+                    if (centerPct && centerLabel) {
+                        centerPct.textContent = '100%';
+                        centerLabel.textContent = '4 Markets';
+                    }
+                });
+            });
+
+            // 4. Filterable Business Outcomes
+            const filterBtns = document.querySelectorAll('.impact-filter');
+            const impactCards = document.querySelectorAll('.impact-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    filterBtns.forEach(b => {
+                        const isSelected = b === btn;
+                        if (isSelected) {
+                            b.classList.add('bg-ink', 'text-ivory');
+                            b.classList.remove('bg-ivory-warm', 'text-ink-muted', 'hover:bg-gold-soft', 'hover:text-ink');
+                        } else {
+                            b.classList.remove('bg-ink', 'text-ivory');
+                            b.classList.add('bg-ivory-warm', 'text-ink-muted', 'hover:bg-gold-soft', 'hover:text-ink');
+                        }
+                    });
+
+                    impactCards.forEach(card => {
+                        const categories = (card.getAttribute('data-category') || '').split(' ');
+                        if (filter === 'all' || categories.includes(filter)) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 5. One-Click Copy Email (Iframe-Safe with document.execCommand)
+            const copyBtn = document.getElementById('copy-email-btn');
+            const copyLabel = document.getElementById('copy-email-label');
+            const toast = document.getElementById('toast');
+            let toastTimer = null;
+
+            function showToast() {
+                if (!toast) return;
+                toast.classList.remove('hidden');
+                toast.classList.add('flex');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toast.classList.add('hidden');
+                    toast.classList.remove('flex');
+                }, 2600);
+            }
+
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    const email = 'manishbn@gmail.com';
+                    try {
+                        const tempInput = document.createElement('textarea');
+                        tempInput.value = email;
+                        tempInput.setAttribute('readonly', '');
+                        tempInput.style.position = 'absolute';
+                        tempInput.style.left = '-9999px';
+                        document.body.appendChild(tempInput);
+                        tempInput.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempInput);
+
+                        copyLabel.textContent = 'Copied!';
+                        showToast();
+                        setTimeout(() => {
+                            copyLabel.textContent = 'Copy Email';
+                        }, 2200);
+                    } catch (err) {
+                        copyLabel.textContent = 'manishbn@gmail.com';
+                    }
+                });
+            }
+
+            // 6. Subtle Scroll Reveal Observer
+            const revealElements = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+                revealElements.forEach(el => observer.observe(el));
+            } else {
+                revealElements.forEach(el => el.classList.add('visible'));
+            }
+
+            // 7. Dynamic Year
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        })();
+    </script>
+</body>
+</html>
